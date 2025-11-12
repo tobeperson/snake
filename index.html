@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>🐍 贪吃蛇游戏</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">得分:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">最高分:</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="gameOver" class="game-over hidden">
+                <h2>游戏结束!</h2>
+                <p>你的得分: <span id="finalScore">0</span></p>
+                <button id="restartBtn" class="restart-btn">重新开始</button>
+            </div>
+            <div id="startScreen" class="start-screen">
+                <h2>欢迎来到贪吃蛇!</h2>
+                <p>使用方向键或 WASD 控制蛇的移动</p>
+                <button id="startBtn" class="start-btn">开始游戏</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-buttons">
+                <button class="control-btn" data-direction="up">↑</button>
+                <div class="control-row">
+                    <button class="control-btn" data-direction="left">←</button>
+                    <button class="control-btn" data-direction="down">↓</button>
+                    <button class="control-btn" data-direction="right">→</button>
+                </div>
+            </div>
+            <div class="mode-controls">
+                <button id="autoModeBtn" class="auto-mode-btn">🤖 自动模式</button>
+            </div>
+            <div class="instructions">
+                <p><strong>操作说明:</strong></p>
+                <p>键盘: ↑↓←→ 或 WASD</p>
+                <p>点击上方按钮或触摸屏幕控制</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
+
